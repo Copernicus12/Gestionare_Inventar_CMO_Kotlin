@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_stock_overview"
+        android:title="@string/nav_stock_overview" />
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="@string/nav_dashboard" />
+    <item
+        android:id="@+id/nav_actions"
+        android:title="@string/nav_actions" />
+    <item
+        android:id="@+id/nav_reports"
+        android:title="@string/nav_reports" />
+    <item
+        android:id="@+id/nav_restock_orders"
+        android:title="@string/nav_restock_orders" />
+    <item
+        android:id="@+id/nav_tracking"
+        android:title="@string/nav_tracking" />
+    <item
+        android:id="@+id/nav_sales_history"
+        android:title="@string/action_sales_history" />
+    <item
+        android:id="@+id/nav_users"
+        android:title="@string/nav_users" />
+</menu>

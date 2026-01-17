@@ -1,0 +1,201 @@
+<resources>
+    <string name="app_name">Stock Pulse</string>
+    <string name="nav_dashboard">Analytics dashboard</string>
+    <string name="nav_stock_overview">Stock overview</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_restock_orders">Restock Orders</string>
+    <string name="nav_tracking">Order Tracking</string>
+    <string name="nav_users">User management</string>
+    <string name="drawer_subtitle">Quick actions</string>
+
+    <string name="search_hint">Search products</string>
+    <string name="sort_label">Sort</string>
+    <string name="report_export_success">Report saved: %1$s</string>
+    <string name="report_export_failed">Unable to generate report.</string>
+    <string name="report_schedule_success">Report schedule saved.</string>
+    <string name="low_stock_notification_title">Low stock</string>
+    <string name="low_stock_notification_body">%1$d products below threshold</string>
+
+    <string name="login_title">Stock Pulse</string>
+    <string name="login_subtitle">Clothing store stock monitoring - Firebase accounts</string>
+    <string name="login_hint">Accounts are stored in Firestore</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Sign in (Firebase)</string>
+    <string name="login_register">Create account</string>
+    <string name="login_register_admin">Create admin account</string>
+    <string name="login_register_locked">Admin already set</string>
+    <string name="role_label">Role</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_manager">Manager</string>
+    <string name="role_employee">Employee</string>
+
+    <string name="main_title">Store stock</string>
+    <string name="main_subtitle">Live updates, orders, RFID audits</string>
+    <string name="actions_label">Quick actions</string>
+    <string name="action_sync">Sync Firebase</string>
+    <string name="action_add">Add product</string>
+    <string name="action_rfid">RFID audit</string>
+    <string name="action_tracking">Track order</string>
+    <string name="action_restock">Restock</string>
+    <string name="action_finish">Finish</string>
+    <string name="action_sale">Issue</string>
+    <string name="action_sales_history">Sales history</string>
+    <string name="action_logout">Log out</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="stock_list_label">Product list</string>
+    <string name="drawer_role_format">Role: %1$s</string>
+
+    <string name="loss_label">Stock loss</string>
+    <string name="loss_percent_default">0%</string>
+    <string name="loss_percent_format">%1$d%%</string>
+    <string name="sensor_stable">Sensors: stable</string>
+    <string name="sensor_movement_detected">Sensors: movement detected</string>
+
+    <string name="status_ready">Status: ready</string>
+    <string name="status_loading">Status: syncing API...</string>
+    <string name="status_synced">Status: synced</string>
+    <string name="status_offline">Status: offline (local)</string>
+    <string name="status_firebase_sync">Status: syncing Firebase...</string>
+    <string name="status_firebase_ready">Status: Firebase connected</string>
+    <string name="status_firebase_offline">Status: Firebase offline</string>
+    <string name="status_scanning">Status: RFID scan...</string>
+    <string name="status_auth_firebase">Signing in...</string>
+    <string name="status_auth_failed">Sign-in failed</string>
+    <string name="status_registering">Creating account...</string>
+    <string name="status_registered">Account active</string>
+    <string name="status_user_exists">Account already exists</string>
+    <string name="status_admin_setup">Set up the first admin account</string>
+    <string name="status_admin_exists">Admin already exists</string>
+
+    <string name="add_product_title">Add new product</string>
+    <string name="add_product_confirm">Add</string>
+    <string name="add_product_cancel">Cancel</string>
+    <string name="add_product_name">Product name</string>
+    <string name="add_product_size">Size (S/M/L/XL)</string>
+    <string name="add_product_quantity">Quantity</string>
+    <string name="add_product_price">Price (RON)</string>
+
+    <string name="size_format">Size: %1$s</string>
+    <string name="quantity_format">%1$d pcs</string>
+    <string name="price_format">%1$.2f RON</string>
+
+    <string name="tracking_title_default">Order tracking</string>
+    <string name="tracking_title_format">Tracking: %1$s</string>
+    <string name="tracking_status_default">Status: pending</string>
+    <string name="tracking_status_format">Status: %1$s</string>
+    <string name="tracking_eta_default">ETA: 45 min</string>
+    <string name="tracking_eta_format">ETA: %1$d min</string>
+    <string name="tracking_missing">Order unavailable</string>
+    <string name="tracking_empty">No orders in progress.</string>
+    <string name="tracking_notification_title">Order tracking</string>
+    <string name="tracking_notification_body">Order %1$s - %2$d%%</string>
+
+    <string name="rfid_title">RFID audit</string>
+    <string name="rfid_confirm">Finish audit</string>
+    <string name="rfid_cancel">Cancel</string>
+    <string name="rfid_hint">Enter scanned quantity for each product.</string>
+    <string name="rfid_expected_format">Expected: %1$d pcs</string>
+    <string name="rfid_scanned_hint">Scanned</string>
+    <string name="rfid_history_label">RFID history</string>
+    <string name="rfid_history_empty">No audits yet.</string>
+    <string name="rfid_history_summary">Scanned: %1$d / %2$d</string>
+
+    <string name="sales_title">Stock issues</string>
+    <string name="sales_reason_hint">Reason (e.g., sale, transfer)</string>
+    <string name="sales_quantity_hint">Issue quantity</string>
+    <string name="sales_confirm">Record issue</string>
+    <string name="sales_cancel">Cancel</string>
+    <string name="sales_history_empty">No issues yet.</string>
+    <string name="sales_history_summary">%1$s -%2$d pcs</string>
+    <string name="sales_history_reason">Reason: %1$s</string>
+
+    <string name="low_stock_label">Low stock</string>
+    <string name="low_stock_count">%1$d products below threshold</string>
+    <string name="low_stock_filter">Low stock filter</string>
+
+    <string name="restock_title">Restock quantity</string>
+    <string name="restock_confirm">Place restock</string>
+    <string name="restock_cancel">Cancel</string>
+    <string name="restock_hint">Quantity</string>
+    <string name="restock_empty">No restock orders.</string>
+    <string name="restock_quantity_summary">Quantity: %1$d pcs</string>
+
+    <string name="dashboard_title">Analytics dashboard</string>
+    <string name="dashboard_stock_chart">Stock distribution</string>
+    <string name="dashboard_sales_chart">Sales last 7 days</string>
+    <string name="dashboard_restock_chart">Restocks last 7 days</string>
+    <string name="dashboard_no_data">No data available.</string>
+    <string name="dashboard_other">Other</string>
+
+    <string name="delete_product_title">Delete product</string>
+    <string name="delete_product_message">Delete %1$s from inventory?</string>
+    <string name="delete_product_success">Product removed.</string>
+    <string name="delete_product_failed">Unable to delete product.</string>
+
+    <string name="user_management_title">User management</string>
+    <string name="user_management_subtitle">Create manager or employee accounts</string>
+    <string name="user_email_hint">User email</string>
+    <string name="user_password_hint">Temporary password</string>
+    <string name="user_create_button">Create user</string>
+    <string name="user_create_success">Account created.</string>
+    <string name="user_create_failed">Unable to create account.</string>
+    <string name="user_create_exists">Account already exists.</string>
+    <string name="toast_not_allowed">Action not allowed for this role.</string>
+
+    <string name="report_title">Reports</string>
+    <string name="report_format">Format</string>
+    <string name="report_range">Frequency</string>
+    <string name="report_export_now">Export now</string>
+    <string name="report_schedule">Schedule</string>
+    <string name="report_preview">Preview</string>
+    <string name="report_type_stock">Stock</string>
+    <string name="report_type_sale">Sale</string>
+    <string name="report_type_restock">Restock</string>
+    <string name="report_stock_detail">Qty %1$d - Size %2$s</string>
+    <string name="report_sale_detail">Qty %1$d - %2$s</string>
+    <string name="report_restock_detail">Qty %1$d - %2$s</string>
+
+    <string name="error_fill_fields">Fill in all fields.</string>
+    <string name="error_fill_credentials">Enter email and password.</string>
+    <string name="error_invalid_quantity">Invalid quantity.</string>
+    <string name="error_not_enough_stock">Not enough stock.</string>
+    <string name="error_fill_reason">Enter a reason.</string>
+
+    <string name="toast_login_failed">Sign-in failed.</string>
+    <string name="toast_local_created">Firebase account created.</string>
+    <string name="toast_user_exists">Account already exists.</string>
+    <string name="toast_admin_exists">Admin already exists. Contact admin.</string>
+    <string name="toast_api_offline">API unavailable. Using local data.</string>
+    <string name="toast_no_orders">No active orders.</string>
+    <string name="toast_no_products">No products.</string>
+    <string name="toast_rfid_done">RFID audit completed.</string>
+    <string name="toast_restock_permission">Allow notifications for tracking.</string>
+    <string name="toast_order_already_completed">Order already completed.</string>
+
+    <string-array name="sort_options">
+        <item>Quantity (asc)</item>
+        <item>Quantity (desc)</item>
+        <item>Price (asc)</item>
+        <item>Price (desc)</item>
+        <item>Size (A-Z)</item>
+    </string-array>
+
+    <string-array name="report_formats">
+        <item>CSV</item>
+        <item>PDF</item>
+    </string-array>
+
+    <string-array name="report_ranges">
+        <item>Daily</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+
+    <string-array name="role_options">
+        <item>@string/role_manager</item>
+        <item>@string/role_employee</item>
+    </string-array>
+</resources>
